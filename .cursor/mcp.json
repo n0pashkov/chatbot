@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "augments": {
+      "transport": "http",
+      "url": "https://mcp.augments.dev/mcp"
+    },
+    "mui-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mui/mcp@latest"
+      ]
+    },
+    "vercel": {
+      "url": "https://mcp.vercel.com"
+    },
+    "Neon": {
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {}
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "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"
+      }
+    }
+  }
+}

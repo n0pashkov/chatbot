@@ -1,0 +1,8 @@
+---
+description:"Агент всегда должен использовать mcp для всех действий и генераций."
+globs:
+alwaysApply: true
+action: 
+    use_mcp: true
+---
+
